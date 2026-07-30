@@ -82,7 +82,7 @@ paths:
           in: path
           required: true
           schema:
-            type: integer
+            type: number
       responses:
         "200":
           description: Bill
@@ -105,7 +105,7 @@ paths:
           in: path
           required: true
           schema:
-            type: integer
+            type: number
       requestBody:
         required: true
         content:
@@ -134,7 +134,7 @@ paths:
           in: path
           required: true
           schema:
-            type: integer
+            type: number
       responses:
         "204":
           description: Deleted
@@ -188,7 +188,7 @@ paths:
           in: path
           required: true
           schema:
-            type: integer
+            type: number
       responses:
         "204":
           description: Deleted
@@ -242,7 +242,7 @@ paths:
           in: path
           required: true
           schema:
-            type: integer
+            type: number
       requestBody:
         required: true
         content:
@@ -271,7 +271,7 @@ paths:
           in: path
           required: true
           schema:
-            type: integer
+            type: number
       responses:
         "204":
           description: Deleted
@@ -325,7 +325,7 @@ paths:
           in: path
           required: true
           schema:
-            type: integer
+            type: number
       responses:
         "200":
           description: Asset
@@ -348,7 +348,7 @@ paths:
           in: path
           required: true
           schema:
-            type: integer
+            type: number
       requestBody:
         required: true
         content:
@@ -377,7 +377,7 @@ paths:
           in: path
           required: true
           schema:
-            type: integer
+            type: number
       responses:
         "204":
           description: Deleted
@@ -431,7 +431,7 @@ paths:
           in: path
           required: true
           schema:
-            type: integer
+            type: number
       responses:
         "204":
           description: Deleted
@@ -452,7 +452,7 @@ paths:
           in: path
           required: true
           schema:
-            type: integer
+            type: number
       requestBody:
         required: true
         content:
@@ -560,7 +560,7 @@ paths:
           in: path
           required: true
           schema:
-            type: integer
+            type: number
       responses:
         "200":
           description: Conversation with messages
@@ -583,7 +583,7 @@ paths:
           in: path
           required: true
           schema:
-            type: integer
+            type: number
       responses:
         "204":
           description: Deleted
@@ -604,7 +604,7 @@ paths:
           in: path
           required: true
           schema:
-            type: integer
+            type: number
       responses:
         "200":
           description: List of messages
@@ -623,7 +623,7 @@ paths:
           in: path
           required: true
           schema:
-            type: integer
+            type: number
       requestBody:
         required: true
         content:
@@ -659,7 +659,7 @@ components:
       type: object
       properties:
         id:
-          type: integer
+          type: number
         name:
           type: string
         provider:
@@ -742,7 +742,7 @@ components:
       type: object
       properties:
         id:
-          type: integer
+          type: number
         description:
           type: string
         amount:
@@ -786,7 +786,7 @@ components:
       type: object
       properties:
         id:
-          type: integer
+          type: number
         name:
           type: string
         provider:
@@ -871,7 +871,7 @@ components:
       type: object
       properties:
         id:
-          type: integer
+          type: number
         name:
           type: string
         category:
@@ -979,7 +979,7 @@ components:
       type: object
       properties:
         id:
-          type: integer
+          type: number
         name:
           type: string
         type:
@@ -1050,17 +1050,17 @@ components:
         totalMonthlyExpenses:
           type: number
         totalBills:
-          type: integer
+          type: number
         pendingBills:
-          type: integer
+          type: number
         totalAssets:
-          type: integer
+          type: number
         warningAssets:
-          type: integer
+          type: number
         totalDocuments:
-          type: integer
+          type: number
         totalSubscriptions:
-          type: integer
+          type: number
         monthlySubscriptionCost:
           type: number
         expensesByCategory:
@@ -1101,7 +1101,7 @@ components:
         entity:
           type: string
         entityId:
-          type: ["integer", "null"]
+          type: ["number", "null"]
       required:
         - id
         - type
@@ -1120,7 +1120,7 @@ components:
         dueDate:
           type: string
         daysUntil:
-          type: integer
+          type: number
         amount:
           type: ["number", "null"]
       required:
@@ -1135,7 +1135,7 @@ components:
       type: object
       properties:
         id:
-          type: integer
+          type: number
         title:
           type: string
         createdAt:
@@ -1150,9 +1150,9 @@ components:
       type: object
       properties:
         id:
-          type: integer
+          type: number
         conversationId:
-          type: integer
+          type: number
         role:
           type: string
         content:
@@ -1187,7 +1187,7 @@ components:
       type: object
       properties:
         id:
-          type: integer
+          type: number
         title:
           type: string
         createdAt:
